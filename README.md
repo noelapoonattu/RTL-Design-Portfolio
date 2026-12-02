@@ -1,2 +1,2 @@
 # RTL-Design-Portfolio
-Collection of Verilog, SystemVerilog Design Projects
+Collection of Verilog and SystemVerilog Design Projects
